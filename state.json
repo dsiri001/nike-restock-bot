@@ -1,4 +1,7 @@
 {
-  "alerted_sizes": [],
+  "alerted_sizes": [
+    "2XL",
+    "3XL"
+  ],
   "consecutive_failures": 0
 }
